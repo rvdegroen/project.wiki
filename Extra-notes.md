@@ -1,0 +1,1 @@
+Dit is een pagina, waarbij ik mijn eigen aantekeningen maak voor zaken die ik buiten de les leer. 
