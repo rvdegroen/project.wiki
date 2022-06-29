@@ -23,10 +23,13 @@ I wanted to do something a bit creative so I want the user to make a picture of 
 
 # My application without progressive enhancement
 
-I want the basic functions (basically almost everything) of my application to work without progressive enhancement, so I'm actively choosing to do as little as I can with javascript. I also chose this so I could focus myself on the functionality more, rather than the user experience.
+I want the basic functions of my application to work without progressive enhancement, so I'm actively choosing to do as little as I can with javascript. My main functions are basically adding a dish to the database which is the most important feature for me. I also chose this so I could focus myself on the functionality more, rather than the user experience. 
+
+My application without javascript:
 
 * Without javascript the user can not make a snapshot of their dish and auto-fill in the name of the dish
 * Without javascript the user can type the name of the dish themselves
+* Without javascript the user cannot delete a dish, because the function for the event is written in javascript (with the fetch API)
 
 # The API's that goes in combination with my progressive enhancement
 
