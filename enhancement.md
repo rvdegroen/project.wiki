@@ -10,8 +10,38 @@ Progressive enchancement is when you improve a function or product. The idea of 
 
 ## Examples of progressive enhancement
 
-You can use an escalator as straircase, even when it's not working.
+You can use an escalator as straircase, even when it's not working. In the browser to turn off any sort of progressive enhancement, you could try to turn off your javascript and see if the website's base functions still works. 
 
-# What will I be doing?
+# My application with progressive enhancement
 
-I want the user to make a picture of their dish, by using the webAPI `MediaDevices`, so that the third-part-API `Spoonacular` can sort of “guess” what kind of dish it is, and the I want to put the value of the “guess” or “category” into the input prompt, so that the user doesn’t needs to put in the name of the dish. Without javascript the user is still able to manually fill in the name of their dish.
+With javascript I added the following function: 
+
+* The user can make a snapshot of their dish and the application will fill in the name of the dish for them
+
+I wanted to do something a bit creative so I want the user to make a picture of their dish, by using the webAPI `MediaDevices`, so that the third-part-API `Spoonacular` can sort of “guess” what kind of dish it is, and the I want to put the value of the “guess” or “category” into the input prompt, so that the user doesn’t needs to put in the name of the dish. This is a nice experience for the user, because if they don't have to type the dish name on their own or if they made a dish they don't know the name of, it could be handy. 
+
+# My application without progressive enhancement
+
+I want the basic functions (basically almost everything) of my application to work without progressive enhancement, so I'm actively choosing to do as little as I can with javascript. I also chose this so I could focus myself on the functionality more, rather than the user experience.
+
+* Without javascript the user can not make a snapshot of their dish and auto-fill in the name of the dish
+* Without javascript the user can type the name of the dish themselves
+
+# The API's that goes in combination with my progressive enhancement
+
+For my progressive enhancement I'm also using the following API's: 
+
+1. Spoonacular (third party API) 
+2. MediaDevices (Web API)
+
+I use these both in my script file. So if you would turn off the javascript in your browser, these wouldn't work anymore.
+
+## Spoonacular
+
+In Spoonacular I found that you could do something with “image classification by file”, which will return a category with a value. I wanted to make it so the value is put into the input prompt of the name of the dish in my form, which you can submit a dish.
+
+source: source: https://spoonacular.com/food-api/docs#Image-Classification-File.
+
+## MediaDevices
+
+I use mediaDevices to let the application have access to your mediadevice, specifically a videocamera (something that can "stream" a video) of your device. After 3000 ms, it will take a snapshot and it will send the picture to the Spoonacular API to let it do it's own "magic" and figure out what dish it is. 
