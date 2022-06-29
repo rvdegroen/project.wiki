@@ -1,10 +1,12 @@
 # Table of Contents
 
+- [Table of Contents](#table-of-contents)
 - [What is version control?](#what-is-version-control-)
 - [What is Git?](#what-is-git-)
 - [How do I use Git?](#how-do-i-use-git-)
 - [How do I use version control?](#how-do-i-use-version-control-)
 - [How to write commits?](#how-to-write-commits-)
+- [About Open Source Projects](#about-open-source-projects)
 
 # What is version control?
 
