@@ -86,3 +86,35 @@ Let’s start with why is it important to know how to write a commit? Well, if y
 *  `Changed style`
 *  `oops`
 *  `I think I fixed it this time?`
+
+# About Open Source Projects
+
+Open source projects are projects that people can use. How people can use your work, depends on the license you have chosen for your project. 
+
+## About licenses
+
+Choosing a license guarantees that others can work on your project, without any troubles and protects you from legal situations.  
+
+The most popular licenses are 
+* Apache 2.0
+* MIT (everyone can do with your code what they want and make it closed source) 
+* GPLv3 (everyone can do with your code what they want, but it must remain open source)
+
+You add a license in your github respository by creating a license file and simply copy & paste the license in it.
+This is another handy link: https://choosealicense.com/  
+
+### The license I chose for this project
+
+For this project I chose a GPLv3 license, because I don't want people to use my code without getting any credit or allow it being used in "closed source projects". I know it's not really something to worry about it right now, but this is what I want nonetheless. 
+
+## Readme
+A readme is for the following:
+Telling you what the project does
+Why the project is useful
+How to get started
+Where you can look for help if needed
+
+You can also use it to answer other questions people might have about your project or how you handle contributions, what the goals are, the licenses, whether or not you accept contributions etc.  
+
+If you need help to make a readme, visit https://www.makeareadme.com/ for help. 
+
