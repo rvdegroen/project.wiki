@@ -25,7 +25,3 @@
 * [Feedback](https://github.com/rvdegroen/project/wiki/feedback)
 * [Process](https://github.com/rvdegroen/project/wiki/process)
 * [Resources](https://github.com/rvdegroen/project/wiki/resources)
-
-## Notes & Knowledge
-* [Research](https://github.com/rvdegroen/project/wiki/Research)
-* [Commands](https://github.com/rvdegroen/project/wiki/Commands)
