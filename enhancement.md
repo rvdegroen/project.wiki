@@ -31,6 +31,10 @@ My application without javascript:
 * Without javascript the user can type the name of the dish themselves
 * Without javascript the user cannot delete a dish, because the function for the event is written in javascript (with the fetch API)
 
+## Why does delete not work? 
+
+On my client-side on the `dish-details.ejs` file I'm using the method of `DELETE` to delete my dish. If the response status is 200, also known as `ok`, it will send me to my `/` route (written in my javascript file). This is all written in javascript, because I'm using fetch to react after using the fetch. 
+
 # The API's that goes in combination with my progressive enhancement
 
 For my progressive enhancement I'm also using the following API's: 
