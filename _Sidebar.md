@@ -20,7 +20,6 @@
 ## Client-side
 * [Progressive Enhancement](https://github.com/rvdegroen/project/wiki/enhancement)
 * [API's research](https://github.com/rvdegroen/project/wiki/api)
-* [Client-side Component](https://github.com/rvdegroen/project/wiki/component)
 
 ## Meta 
 * [Feedback](https://github.com/rvdegroen/project/wiki/feedback)
