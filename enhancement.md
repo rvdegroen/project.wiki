@@ -19,7 +19,7 @@ With javascript I added the following function:
 
 * The user can make a snapshot of their dish and the application will fill in the name of the dish for them
 
-I wanted to do something a bit creative so I want the user to make a picture of their dish, by using the webAPI `MediaDevices`, so that the third-part-API `Spoonacular` can sort of “guess” what kind of dish it is, and the I want to put the value of the “guess” or “category” into the input prompt, so that the user doesn’t needs to put in the name of the dish. This is a nice experience for the user, because if they don't have to type the dish name on their own or if they made a dish they don't know the name of, it could be handy. 
+I wanted to do something a bit creative so I want the user to make a picture of their dish, by using the webAPI `MediaDevices`, so that the third-party-API `Spoonacular` can sort of “guess” what kind of dish it is, and the I want to put the value of the “guess” or “category” into the input prompt, so that the user doesn’t needs to put in the name of the dish. This is a nice experience for the user, because if they don't have to type the dish name on their own or if they made a dish they don't know the name of, it could be handy. 
 
 # My application without progressive enhancement
 
