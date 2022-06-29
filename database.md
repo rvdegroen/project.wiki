@@ -1,7 +1,8 @@
 # Table of Contents
 
 - [MongoDB](#mongodb)
-- [Database Structure](#database-structure)
+- [Data Types](#data-types)
+- [Structure of my Database](#structure-of-my-database)
 
 # MongoDB
 
@@ -18,7 +19,7 @@ I'm using several input fields, such as name of a dish, quality of a dish, ingre
 3. For the ingredients of a dish, I'm using an array of strings. With every Comma in between words, it will create an item in the ingredients array in my mongoDB databse. 
 4. Dish tags is also an array of different checks a user has given to the checkmarks. Every check is a different item in the tags array. 
 
-## Structure of my Database
+# Structure of my Database
 
 I have a database called dish-exchange and in there I am only using one collection called `dishes` (in my code it's `dishesCollection`). I'm using this collection to put in the documents of my dishes that are created by the user in my application. The user can also edit and delete a document from the database of a dish. Here below you can see how my database looks like: 
 
