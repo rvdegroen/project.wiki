@@ -1,8 +1,9 @@
 # Table of Contents
 
-- []()
-- []()
-- []()
+- [What is progressive enhancement](#what-is-progressive-enhancement)
+- [My application with progressive enhancement](#my-application-with-progressive-enhancement)
+- [My application without progressive enhancement](#my-application-without-progressive-enhancement)
+- [The API's that goes in combination with my progressive enhancement](#the-api-s-that-goes-in-combination-with-my-progressive-enhancement)
 
 # What is progressive enhancement
 
