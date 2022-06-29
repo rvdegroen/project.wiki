@@ -1,11 +1,11 @@
 # Table of Contents
 
-- [Deploying](#deploying)
+- [What is Deploying](#what-is-deploying)
 - [Pre-installation](#pre-installation)
 - [Installation](#installation)
 - [Deployment](#deployment)
 
-# Deploying
+# What is Deploying
 
 For deployment I'm using Heroku, because in week 4, our teacher Ivo demonstrated how to deploy in Heroku. I figured if I'd use Heroku and something were to go wrong, I'd be able to quickly fix any issues I'm having. This is important to me, because I only have a limited amount of time to work on my feature.
 
