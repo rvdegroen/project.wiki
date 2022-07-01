@@ -1,6 +1,5 @@
 # Table of Contents
 
-- [Table of Contents](#table-of-contents)
 - [What is version control?](#what-is-version-control-)
 - [What is Git?](#what-is-git-)
 - [How do I use Git?](#how-do-i-use-git-)
